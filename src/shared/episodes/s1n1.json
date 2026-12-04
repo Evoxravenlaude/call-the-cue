@@ -1,0 +1,44 @@
+{
+  "season": 1, "night": 1, "id": "s1n1",
+  "title": "First Tech",
+  "situation": "Tech rehearsal. Your first night in the booth at the Halloran.",
+  "mechanic": "none",
+  "preShow": [
+    { "from": "NOTE", "text": "New SM: welcome. The booth is yours. Don't touch the grey prompt book on the shelf. — Mags" },
+    { "from": "LX · Tunde", "text": "Lights here. The board's older than me, but she works." },
+    { "from": "SND · Priya", "text": "Sound standing by. Ignore the hum. It's always been there." }
+  ],
+  "characters": ["ROSA", "HAL"],
+  "script": [
+    { "who": "ROSA", "line": "The last train left an hour ago." },
+    { "who": "HAL",  "line": "Then we wait for the [[SQ1]]first one." },
+    { "who": "ROSA", "line": "In this cold? Light a [[LX1]]fire, at least." },
+    { "who": "HAL",  "line": "Say something worth keeping you [[LX2]]warm." },
+    { "who": "ROSA", "line": "Stay. That's one [[SQ2]]word." },
+    { "who": "HAL",  "line": "It's the only one I've [[LX3]]got." },
+    { "who": "ROSA", "line": "Then ask me again tomorrow [[CUR1]]night." }
+  ],
+  "cues": {
+    "SQ1":  { "type": "sound",   "label": "Distant train whistle", "sfx": "whistle" },
+    "LX1":  { "type": "light",   "label": "Firelight up",          "state": "firelight" },
+    "LX2":  { "type": "light",   "label": "Warm the bench",        "state": "warm" },
+    "SQ2":  { "type": "sound",   "label": "Wind gust",             "sfx": "wind" },
+    "LX3":  { "type": "light",   "label": "Fade to the bench",     "state": "bench" },
+    "CUR1": { "type": "curtain", "label": "Curtain down" }
+  },
+  "goodThreshold": 70,
+  "postShow": {
+    "good":   [ { "from": "DIR · Mags", "text": "Clean tech. Go home. Sleep." } ],
+    "bad":    [ { "from": "DIR · Mags", "text": "Rough first night. Everyone's is. Dress tomorrow." } ],
+    "always": [ { "from": "BOOTH", "text": "On your way out, the ghost light is already on. Nobody admits to switching it on." } ]
+  },
+  "clue": {
+    "threshold": 80, "id": "callsheet-1987",
+    "title": "Call sheet, 14 October 1987",
+    "text": "Bottom of the desk drawer. Production: Winter Platform. Stage manager: E. Crane. Signed in 6:30 pm. Never signed out."
+  },
+  "vote": {
+    "question": "The grey prompt book is on the shelf. Do you open it?",
+    "options": [ { "id": "open", "label": "Open it" }, { "id": "leave", "label": "Leave it on the shelf" } ]
+  }
+}

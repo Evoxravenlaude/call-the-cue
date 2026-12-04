@@ -1,0 +1,8 @@
+{
+  "enabled": true,
+  "name": "Check episodes",
+  "description": "When an episode file changes, check it against the story bible and the episode rules.",
+  "version": "1",
+  "when": { "type": "fileEdited", "patterns": ["src/shared/episodes/*.json"] },
+  "then": { "type": "askAgent", "prompt": "An episode changed. Check: every [[ID]] in the script has a cue entry and every cue is used; exactly 6 non-decoy cues; the last cue is a curtain; it matches the season arc and tone in .kiro/steering/story.md; vote option ids match the next night's preShowByVote keys. List problems and fix them." }
+}

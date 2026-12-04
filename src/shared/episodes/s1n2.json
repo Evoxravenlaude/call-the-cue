@@ -1,0 +1,46 @@
+{
+  "season": 1, "night": 2, "id": "s1n2",
+  "title": "Dress",
+  "situation": "Dress rehearsal. Full costume, full lights, empty house.",
+  "mechanic": "phantom",
+  "preShowByVote": {
+    "open":  [ { "from": "BOOTH", "text": "The prompt book is full of tiny pencil cue calls. One page is bookmarked: tonight's scene." } ],
+    "leave": [ { "from": "BOOTH", "text": "You left the grey prompt book on the shelf. It is lying open on your desk." } ]
+  },
+  "preShow": [
+    { "from": "LX · Tunde", "text": "Did someone touch my board? There's a state in here I didn't build." },
+    { "from": "SND · Priya", "text": "Show file's clean. Six cues. Nothing else." }
+  ],
+  "characters": ["ROSA", "HAL"],
+  "script": [
+    { "who": "HAL",  "line": "You stayed all [[LX1]]night." },
+    { "who": "ROSA", "line": "The bench stayed. I just didn't [[SQ1]]argue." },
+    { "who": "HAL",  "line": "The stationmaster says the line is [[SQ9]]closed." },
+    { "who": "ROSA", "line": "Lines close. People [[LX2]]don't." },
+    { "who": "HAL",  "line": "Some people [[SQ2]]do." },
+    { "who": "ROSA", "line": "Not you. You always come [[CUR1]]back." }
+  ],
+  "cues": {
+    "LX1":  { "type": "light",   "label": "Dawn",                 "state": "dawn" },
+    "SQ1":  { "type": "sound",   "label": "Birds",                "sfx": "birds" },
+    "SQ9":  { "type": "sound",   "label": "Bell (pencil, not in show file)", "sfx": "bell", "phantom": true },
+    "LX2":  { "type": "light",   "label": "Cold morning",         "state": "cold" },
+    "SQ2":  { "type": "sound",   "label": "Wind",                 "sfx": "wind" },
+    "CUR1": { "type": "curtain", "label": "Curtain down" }
+  },
+  "goodThreshold": 70,
+  "postShow": {
+    "good":   [ { "from": "DIR · Mags", "text": "Good dress. Who added the bell? Keep it. It works." } ],
+    "bad":    [ { "from": "DIR · Mags", "text": "Sloppy. And who added a bell?" } ],
+    "always": [ { "from": "SND · Priya", "text": "That bell is not in my show file. I checked twice." } ]
+  },
+  "clue": {
+    "threshold": 80, "id": "page-41",
+    "title": "Prompt book, page 41",
+    "text": "In pencil, in the margin: \"If the house is kind, he'll let us finish. — E.C.\""
+  },
+  "vote": {
+    "question": "Do you tell Mags about the bell?",
+    "options": [ { "id": "tell", "label": "Tell her" }, { "id": "booth", "label": "Keep it in the booth" } ]
+  }
+}

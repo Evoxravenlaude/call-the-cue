@@ -1,0 +1,8 @@
+{
+  "enabled": true,
+  "name": "Keep the engine pure",
+  "description": "Stop client, server or Devvit code leaking into the shared engine.",
+  "version": "1",
+  "when": { "type": "fileEdited", "patterns": ["src/shared/engine/**/*.ts"] },
+  "then": { "type": "askAgent", "prompt": "Check the changed engine file. It must not import from src/client, src/server or @devvit, and must not use window or document. If it does, move that code out." }
+}
