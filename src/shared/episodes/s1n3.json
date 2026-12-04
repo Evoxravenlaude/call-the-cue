@@ -1,51 +1,99 @@
 {
-  "season": 1, "night": 3, "id": "s1n3",
+  "season": 1,
+  "night": 3,
+  "id": "s1n3",
   "title": "First Preview",
   "situation": "First preview. A real audience. Twenty winters have passed on stage.",
   "mechanic": "decoy",
   "preShowByVote": {
-    "tell":  [ { "from": "DIR · Mags", "text": "A bell nobody programmed. Fine. If it rings tonight, let it ring." } ],
-    "booth": [ { "from": "BOOTH", "text": "You kept the bell to yourself. Someone has pencilled a new cue into your script anyway." } ]
+    "tell": [
+      {
+        "from": "DIR · Mags",
+        "text": "A bell nobody programmed. Fine. If it rings tonight, let it ring."
+      }
+    ],
+    "booth": [
+      {
+        "from": "BOOTH",
+        "text": "You kept the bell to yourself. Someone has pencilled a new cue into your script anyway."
+      }
+    ]
   },
   "preShow": [
-    { "from": "BOOTH", "text": "Faint pencil cues are not yours. Do not call them." },
-    { "from": "LX · Tunde", "text": "House is in. She's running hot tonight." }
+    {
+      "from": "BOOTH",
+      "text": "Faint pencil cues are not yours. Do not call them."
+    },
+    {"from": "LX · Tunde", "text": "House is in. She's running hot tonight."}
   ],
   "characters": ["ROSA", "HAL"],
   "script": [
-    { "who": "ROSA", "line": "Twenty winters. The paint is [[LX1]]new." },
-    { "who": "HAL",  "line": "The bench isn't. I wouldn't let them [[SQ1]]move it." },
-    { "who": "ROSA", "line": "You [[LX13]]stayed." },
-    { "who": "HAL",  "line": "Someone had to keep the light [[LX2]]on." },
-    { "who": "ROSA", "line": "For a train that never [[SQ2]]came?" },
-    { "who": "HAL",  "line": "For you. It [[LX3]]came." },
-    { "who": "ROSA", "line": "Then why does it still feel like [[CUR1]]goodbye?" }
+    {"who": "ROSA", "line": "Twenty winters. The paint is [[LX1]]new."},
+    {
+      "who": "HAL",
+      "line": "The bench isn't. I wouldn't let them [[SQ1]]move it."
+    },
+    {"who": "ROSA", "line": "You [[LX13]]stayed."},
+    {"who": "HAL", "line": "Someone had to keep the light [[LX2]]on."},
+    {"who": "ROSA", "line": "For a train that never [[SQ2]]came?"},
+    {"who": "HAL", "line": "For you. It [[LX3]]came."},
+    {"who": "ROSA", "line": "Then why does it still feel like [[CUR1]]goodbye?"}
   ],
   "cues": {
-    "LX1":  { "type": "light",   "label": "Bright new station",   "state": "bright" },
-    "SQ1":  { "type": "sound",   "label": "Bench creak",          "sfx": "creak" },
-    "LX13": { "type": "light",   "label": "LX 13 — blackout (pencil)", "state": "blackout", "decoy": true },
-    "LX2":  { "type": "light",   "label": "Ghost light glow",     "state": "ghostlight" },
-    "SQ2":  { "type": "sound",   "label": "Train, far away",      "sfx": "train" },
-    "LX3":  { "type": "light",   "label": "Warm to the two of them", "state": "warm" },
-    "CUR1": { "type": "curtain", "label": "Curtain down" }
+    "LX1": {"type": "light", "label": "Bright new station", "state": "bright"},
+    "SQ1": {"type": "sound", "label": "Bench creak", "sfx": "creak"},
+    "LX13": {
+      "type": "light",
+      "label": "LX 13 — blackout (pencil)",
+      "state": "blackout",
+      "decoy": true
+    },
+    "LX2": {
+      "type": "light",
+      "label": "Ghost light glow",
+      "state": "ghostlight"
+    },
+    "SQ2": {"type": "sound", "label": "Train, far away", "sfx": "train"},
+    "LX3": {
+      "type": "light",
+      "label": "Warm to the two of them",
+      "state": "warm"
+    },
+    "CUR1": {"type": "curtain", "label": "Curtain down"}
   },
   "goodThreshold": 70,
   "postShow": {
-    "good":   [ { "from": "DIR · Mags", "text": "They laughed in the right places. They cried in the right places." } ],
-    "bad":    [ { "from": "DIR · Mags", "text": "We lost them in the middle. Notes at six." } ],
+    "good": [
+      {
+        "from": "DIR · Mags",
+        "text": "They laughed in the right places. They cried in the right places."
+      }
+    ],
+    "bad": [
+      {
+        "from": "DIR · Mags",
+        "text": "We lost them in the middle. Notes at six."
+      }
+    ],
     "always": [
-      { "from": "HEADSET", "text": "…standby… thirteen…" },
-      { "from": "LX · Tunde", "text": "Board just jumped to cue 13. We don't have a cue 13." }
+      {"from": "HEADSET", "text": "…standby… thirteen…"},
+      {
+        "from": "LX · Tunde",
+        "text": "Board just jumped to cue 13. We don't have a cue 13."
+      }
     ]
   },
   "clue": {
-    "threshold": 80, "id": "clipping-1987",
+    "threshold": 80,
+    "id": "clipping-1987",
     "title": "Newspaper clipping, 15 October 1987",
     "text": "\"Blackout halts opening night at the Halloran. Stage manager missing.\""
   },
   "vote": {
     "question": "Cue 13 is in the board now. Keep it in the show?",
-    "options": [ { "id": "keep13", "label": "Leave cue 13 in" }, { "id": "delete13", "label": "Delete it" } ]
+    "options": [
+      {"id": "keep13", "label": "Leave cue 13 in"},
+      {"id": "delete13", "label": "Delete it"}
+    ]
   }
 }
