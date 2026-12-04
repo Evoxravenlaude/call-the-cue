@@ -3,28 +3,151 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Splash</title>
+    <title>Call the Cue</title>
     <link rel="modulepreload" href="splash.js">
     <style>
+    :root {
+      --bg: #0b0b0c;
+      --text: #edeae3;
+      --amber: #ffb340;
+      --amber-dim: #7a4e10;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html,
     body {
       margin: 0;
       width: 100dvw;
       height: 100dvh;
       overflow: hidden;
-      display: grid;
-      place-items: center;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
     }
+
     main {
-      display: grid;
-      gap: 1rem;
-      justify-items: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1.5rem;
+      padding: 2rem 1.5rem;
+      text-align: center;
+      max-width: 480px;
+      width: 100%;
+    }
+
+    .cue-light {
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: var(--amber);
+      box-shadow: 0 0 12px 4px var(--amber);
+      animation: pulse 2s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+      0%,
+      100% {
+        opacity: 1;
+      }
+      50% {
+        opacity: 0.4;
+      }
+    }
+
+    .night-label {
+      font-size: 0.75rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--amber);
+      opacity: 0.8;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(1.4rem, 5vw, 2rem);
+      font-family: Georgia, 'Times New Roman', serif;
+      font-weight: normal;
+      line-height: 1.25;
+    }
+
+    .night-title {
+      font-size: 0.9rem;
+      color: #a09d96;
+      margin: 0;
+    }
+
+    .situation {
+      font-size: 0.85rem;
+      font-style: italic;
+      color: #c8c4bc;
+      max-width: 320px;
+    }
+
+    #start-btn {
+      margin-top: 0.5rem;
+      min-width: 200px;
+      min-height: 56px;
+      padding: 0 2rem;
+      background: var(--amber);
+      color: #0b0b0c;
+      border: none;
+      border-radius: 28px;
+      font-size: 1rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      cursor: pointer;
+      touch-action: manipulation;
+      transition:
+        transform 0.1s,
+        box-shadow 0.1s;
+      box-shadow: 0 0 20px 4px rgba(255, 179, 64, 0.3);
+    }
+
+    #start-btn:active {
+      transform: scale(0.96);
+      box-shadow: 0 0 10px 2px rgba(255, 179, 64, 0.2);
+    }
+
+    .steps {
+      font-size: 0.78rem;
+      color: #807d78;
+      line-height: 1.8;
+      text-align: left;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .steps li::before {
+      content: attr(data-n) '. ';
+      color: var(--amber);
     }
     </style>
   </head>
   <body>
     <main>
-      <img src="/snoo.png" width="201" height="200" alt="Snoo">
-      <button id="start-btn" type="button">Start</button>
+      <div class="cue-light" aria-hidden="true"></div>
+      <p class="night-label">Night 1 — Season 1</p>
+      <h1>Call the Cue</h1>
+      <p class="night-title">First Tech</p>
+      <p class="situation">
+        Tech rehearsal. Your first night in the booth at the Halloran.
+      </p>
+      <button id="start-btn" type="button">Take your seat →</button>
+      <ul class="steps" aria-label="How to play">
+        <li data-n="1">Watch the script. See the cue marker ▸</li>
+        <li data-n="2">Hold GO for Standby, release on the word</li>
+        <li data-n="3">Six cues. Score out of 100.</li>
+      </ul>
     </main>
     <script src="splash.js" type="module"></script>
   </body>

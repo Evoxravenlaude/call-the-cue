@@ -16,7 +16,10 @@
     "test:types": "tsc --build",
     "test:unit": "node --experimental-strip-types --no-warnings=ExperimentalWarning --test 'src/**/*.test.ts'",
     "publish": "npm run clean && npm run build && devvit publish",
-    "watch": "sh -c 'trap \"kill 0\" exit; npm run build:client -- --watch=forever& npm run build:server -- --watch=forever& wait' --"
+    "watch": "sh -c 'trap \"kill 0\" exit; npm run build:client -- --watch=forever& npm run build:server -- --watch=forever& wait' --",
+    "episodes": "node scripts/gen-episodes.mjs",
+    "prebuild": "npm run episodes",
+    "pretest:types": "npm run episodes"
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.6",
