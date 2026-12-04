@@ -22,7 +22,7 @@
     "pretest:types": "npm run episodes"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.6",
+    "@biomejs/biome": "2.6.10",
     "@devvit/web": "0.15.6",
     "@types/node": "24.19.2",
     "devvit": "0.15.6",
