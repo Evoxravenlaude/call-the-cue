@@ -1,5 +1,4 @@
 // Turns the episode JSON files into a TypeScript module, so TypeScript never imports JSON.
-import {execSync} from 'node:child_process'
 import {readdirSync, readFileSync, writeFileSync} from 'node:fs'
 
 const dir = 'src/shared/episodes'
@@ -15,5 +14,4 @@ for (const f of files) {
   src += `export const ${name}Raw = ${JSON.stringify(data, null, 2)}\n\n`
 }
 writeFileSync(out, src)
-execSync(`npx biome check --write ${out}`, {stdio: 'inherit'})
 console.log(`episodes: wrote ${files.length} nights to ${out}`)

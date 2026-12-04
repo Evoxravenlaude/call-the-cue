@@ -27,5 +27,8 @@
   },
   "scripts": {
     "dev": "npm run watch"
+  },
+  "dev": {
+    "subreddit": "cue_the_call_dev"
   }
 }
